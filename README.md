@@ -133,7 +133,7 @@ The most important thing to do is to use your brain and valuable time to work de
 </div>
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+<img width="100%" src="https://raw.githubusercontent.com/mdshovon97/enable-data-disabled-indicator/main/preview/gh-space-shooter.webp"/>
 </div>
 
 <div align="center">
